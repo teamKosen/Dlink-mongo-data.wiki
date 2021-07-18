@@ -24,3 +24,10 @@ Welcome to the Dlink-mongo-data wiki!
 ローカルのMongoDBに渡すのであれば、そんなに難しいものは無いです。[--db]で対象のDB [--collection]で作成するコレクション、[--file]で対象のjsonを指定します。
 
 `mongoimport --db kanji --collection shopdatas --drop --file shopdatas.json`
+
+2021/7/18
+補足
+
+jsonファイルの名前の付け方
+<collection名>_<version>.json
+
