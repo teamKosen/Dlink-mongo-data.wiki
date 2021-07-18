@@ -29,5 +29,5 @@ Welcome to the Dlink-mongo-data wiki!
 補足
 
 jsonファイルの名前の付け方
-<collection名>_<version>.json
+<collection名>_<version情報>.json
 
