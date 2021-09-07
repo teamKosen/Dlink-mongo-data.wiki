@@ -35,4 +35,5 @@ jsonファイルの名前の付け方
 補足
 
 上のコマンドでjsonファイルのインポートに失敗する場合は以下のコマンドを試してみる。
+
 `mongoimport --db dbName --collection collectionName --jsonArray --drop --file jsonfile.json`
