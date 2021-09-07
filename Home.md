@@ -31,3 +31,8 @@ Welcome to the Dlink-mongo-data wiki!
 jsonファイルの名前の付け方
 <collection名>_<version情報>.json
 
+2021/9/7
+補足
+
+上のコマンドでjsonファイルのインポートに失敗する場合は以下のコマンドを試してみる。
+`mongoimport --db dbName --collection collectionName --jsonArray --drop --file jsonfile.json`
